@@ -1,41 +1,38 @@
-# Hi, I’m Pruthviraj 👋
+<img src="assets/banner.svg" width="100%" alt="V Pruthviraj Gowda, AI/ML Engineer. I build AI that cites its sources, tools that stay on your machine, and the odd fan that follows your face.">
 
-AI/ML graduate and AI Product Management intern building practical AI systems—from source-grounded RAG apps to data pipelines and physical prototypes.
+**AI/ML Engineer (B.E. in AI & ML, 2026) building grounded LLM apps and automation with Python, LangChain, FastAPI and Ollama. Creator of a results-collection tool used by 40+ college lecturers.**
 
-I work primarily with Python and also build with TypeScript, JavaScript, HTML, and CSS. I’m interested in retrieval systems, applied machine learning, developer tools, and products that turn complex information into something people can use.
+🔭 **Now:** Local-first AI tools and retrieval systems that show where their answers come from.  
+📫 **Reach me:** [vpruthvirajgowda@gmail.com](mailto:vpruthvirajgowda@gmail.com) · [LinkedIn](https://www.linkedin.com/in/v-pruthviraj-gowda)
 
-## Featured work
+## Featured projects
 
-### 🏛️ ConstiBot — Indian Constitution AI Chatbot
+- **[VTU Results Automation](https://github.com/Pruthviii23/VTU_results)**: Collects a whole class's semester results, reads the CAPTCHA with a custom CRNN, and writes Excel and PDF reports. Used by 40+ college lecturers.
+- **[ConstiBot](https://github.com/Pruthviii23/constitution_chatbot)**: Ask India's Constitution a question and get an answer with article numbers and page citations.
+- **[Iris](https://github.com/Pruthviii23/Iris)**: A private dashboard for one Windows PC that learns what normal looks like and has an on-device model write hourly briefs.
+- **[Murmur](https://github.com/Pruthviii23/STT)**: Hold a key, talk, let go: your words are transcribed on your own machine and typed where your cursor is.
+- **[Facet](https://github.com/Pruthviii23/facet)**: A calm monthly budget app that can read bank SMS and has no permission to use the internet. · [Get the APK](https://github.com/Pruthviii23/facet/releases/latest)
+- **[SP3 Mono-Wheel EV](https://github.com/Pruthviii23/Mono-Wheel-EV-SP3)**: A full-size, one-wheeled electric vehicle prototype, welded, wired and programmed by a team of four. · [Project page](https://pruthviii23.github.io/Mono-Wheel-EV-SP3/)
 
-An AI assistant for asking questions about the Indian Constitution with cited source pages.
+## Stack
 
-- Built a RAG pipeline over a 402-page source document, indexed as 2,628 chunks
-- Used MMR retrieval and history-aware follow-up handling to retrieve relevant context
-- Built with FastAPI, LangChain, ChromaDB, Groq/Ollama, Next.js, and Tailwind
-- [Repository](https://github.com/Pruthviii23/constitution_chatbot) · [Live demo](https://constitution-chatbot-pruthviii23s-projects.vercel.app)
+**Languages**<br>
+![Python](https://img.shields.io/badge/Python-8F3820?style=flat-square&logo=python&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-8F3820?style=flat-square&logo=kotlin&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-8F3820?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-8F3820?style=flat-square&logo=javascript&logoColor=white) ![C++ (Arduino)](https://img.shields.io/badge/C%2B%2B%20%28Arduino%29-8F3820?style=flat-square&logo=cplusplus&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-8F3820?style=flat-square)
 
-### ⚡ SP3 — Mono-Wheel EV
+**AI & ML**<br>
+![RAG](https://img.shields.io/badge/RAG-1E6B63?style=flat-square) ![LLM applications](https://img.shields.io/badge/LLM%20applications-1E6B63?style=flat-square) ![LangChain](https://img.shields.io/badge/LangChain-1E6B63?style=flat-square&logo=langchain&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-1E6B63?style=flat-square&logo=ollama&logoColor=white) ![Groq](https://img.shields.io/badge/Groq-1E6B63?style=flat-square) ![Gemini API](https://img.shields.io/badge/Gemini%20API-1E6B63?style=flat-square&logo=googlegemini&logoColor=white) ![TensorFlow/Keras](https://img.shields.io/badge/TensorFlow%2FKeras-1E6B63?style=flat-square&logo=tensorflow&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-1E6B63?style=flat-square&logo=opencv&logoColor=white) ![faster-whisper](https://img.shields.io/badge/faster--whisper-1E6B63?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-1E6B63?style=flat-square&logo=scikitlearn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-1E6B63?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-1E6B63?style=flat-square&logo=numpy&logoColor=white)
 
-Part of a four-person team building a full-scale mono-wheel electric-vehicle prototype from scratch.
+**Frameworks**<br>
+![FastAPI](https://img.shields.io/badge/FastAPI-5B4B8A?style=flat-square&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-5B4B8A?style=flat-square&logo=flask&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-5B4B8A?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-5B4B8A?style=flat-square&logo=react&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-5B4B8A?style=flat-square&logo=tailwindcss&logoColor=white) ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-5B4B8A?style=flat-square&logo=jetpackcompose&logoColor=white)
 
-- 2000W hub motor, custom 72V (20s5p) Li-ion battery pack, Arduino control, MPU6500 IMU, and DAC throttle control
-- The current prototype is tilt-controlled and speed-based; true PID self-balancing is future work
-- [Repository](https://github.com/Pruthviii23/Mono-Wheel-EV-SP3)
+**Tools**<br>
+![Git/GitHub](https://img.shields.io/badge/Git%2FGitHub-6B5320?style=flat-square&logo=github&logoColor=white) ![Selenium](https://img.shields.io/badge/Selenium-6B5320?style=flat-square&logo=selenium&logoColor=white) ![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-6B5320?style=flat-square) ![Arduino](https://img.shields.io/badge/Arduino-6B5320?style=flat-square&logo=arduino&logoColor=white) ![ESP32](https://img.shields.io/badge/ESP32-6B5320?style=flat-square&logo=espressif&logoColor=white) ![KiCad](https://img.shields.io/badge/KiCad-6B5320?style=flat-square&logo=kicad&logoColor=white)
 
-### 🏁 Formula 1 Data Pipeline
+**Cloud & data**<br>
+![ChromaDB](https://img.shields.io/badge/ChromaDB-2F5573?style=flat-square) ![SQLite](https://img.shields.io/badge/SQLite-2F5573?style=flat-square&logo=sqlite&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-2F5573?style=flat-square&logo=vercel&logoColor=white) ![Railway](https://img.shields.io/badge/Railway-2F5573?style=flat-square&logo=railway&logoColor=white)
 
-A Python pipeline that collects, integrates, and analyzes Formula 1 results from 2016–2024 for ML exploration.
+## Off the keyboard (nearly)
 
-- Selenium/BeautifulSoup data collection and Pandas/NumPy data processing
-- Integrates race results, qualifying, practice, fastest-lap, and pit-stop data
-- [Repository](https://github.com/Pruthviii23/Formula-1-Data-Scraping-Prediction-Project)
-
-## Currently
-
-- AI PM intern at a service-based company
-- Building AI/ML projects and improving end-to-end product engineering skills
-
-## Let’s connect
-
-vpruthvirajgowda@gmail.com
+🏆 Best Project of the Year 2025 for the Mono-Wheel EV, evaluated by an ISRO-affiliated judge associated with the Chandrayaan-2 mission.  
+💡 Face-Tracking Smart Fan selected for the YUKTI National Innovation Repository (ID: IR2025-966845).  
+🚀 Two-time college finalist for Smart India Hackathon (SIH).
